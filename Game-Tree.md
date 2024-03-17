@@ -32,9 +32,7 @@ Returns an array of parents for the game state. If none are found, the result ar
 Returns an array of children for the game state. If bound by game rules, the result array will be empty.
 
 ## Additional methods
-`tree_utils.py` mostly contain functions for the aforementioned methods.
-
-Currently, there is only one additional static method
+`tree_utils.py` contains functions for tree methods and additional methods.
 
 ### generateGameState(stones, player, player1_points, player2_points)
 * `stones` - The stone amount
@@ -43,3 +41,43 @@ Currently, there is only one additional static method
 * `player2_points` - Optional. Point count for the second player. By default - 0.
 
 Returns the game state in the corresponding `TFFFRRSSS` game state format.
+
+### getPlayer1Points(gameState)
+* `game_state` - Current game state
+
+Returns the point count of the first player.
+
+### getPlayer2Points(gameState)
+* `game_state` - Current game state
+
+Returns the point count of the second player.
+
+### getStones(gameState)
+* `game_state` - Current game state
+
+Returns the remaining stone count.
+
+### getPlayer(gameState)
+* `game_state` - Current game state
+
+Returns which player is currently taking their turn.
+
+### take2stones(gameState)
+* `game_state` - Current game state
+
+Returns the game state if the current player is to pick 2 stones.
+
+### take3stones(gameState)
+* `game_state` - Current game state
+
+Returns the game state if the current player is to pick 3 stones.
+
+### undo_take2stones(gameState)
+* `game_state` - Current game state
+
+Returns the previous game state if the player picked 2 stones.
+
+### undo_take3stones(gameState)
+* `game_state` - Current game state
+
+Returns the previous game state if the player picked 3 stones.
