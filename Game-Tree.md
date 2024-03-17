@@ -42,15 +42,11 @@ Returns an array of children for the game state. If bound by game rules, the res
 
 Returns the game state in the corresponding `TFFFRRSSS` game state format.
 
-### getPlayer1Points(gameState)
-* `game_state` - Current game state
+### getPlayerPoints(gameState, player)
+* `gameState` - Current game state
+* `player` - Player whose points to get
 
-Returns the point count of the first player.
-
-### getPlayer2Points(gameState)
-* `game_state` - Current game state
-
-Returns the point count of the second player.
+Returns the point count of the selected player.
 
 ### getStones(gameState)
 * `game_state` - Current game state
@@ -62,22 +58,14 @@ Returns the remaining stone count.
 
 Returns which player is currently taking their turn.
 
-### take2stones(gameState)
-* `game_state` - Current game state
+### takeStones(gameState, stoneCount)
+* `gameState` - Current game state
+* `stoneCount` - Amount of stones to take
 
-Returns the game state if the current player is to pick 2 stones.
+Returns the next game state according to the amount of stones taken.
 
-### take3stones(gameState)
-* `game_state` - Current game state
+### undo_takeStones(gameState, stoneCount)
+* `gameState` - Current game state
+* `stoneCount` - Amount of stones to return
 
-Returns the game state if the current player is to pick 3 stones.
-
-### undo_take2stones(gameState)
-* `game_state` - Current game state
-
-Returns the previous game state if the player picked 2 stones.
-
-### undo_take3stones(gameState)
-* `game_state` - Current game state
-
-Returns the previous game state if the player picked 3 stones.
+Returns the previous game state according to the number of stones to return.
