@@ -31,6 +31,11 @@ Returns an array of parents for the game state. If none are found, the result ar
 
 Returns an array of children for the game state. If bound by game rules, the result array will be empty.
 
+### getLevel(level)
+* `level` - index of a level in the tree
+
+Returns the game states associated with the specified level.
+
 ## Additional methods
 `tree_utils.py` contains functions for tree methods and additional methods.
 
