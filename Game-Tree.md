@@ -7,7 +7,7 @@ Game states are described as a 9-digit number in a format `TFFFRRSSS`, where:
 
 ***
 
-## Class gameTree
+## Class GameTree
 This class provides tree data and associated methods.
 
 Tree data is stored in an irregular 2d array where each level contains the associated game states.
@@ -21,17 +21,17 @@ Tree data is stored in an irregular 2d array where each level contains the assoc
 
 Constructor for the game tree.
 
-### findParent(game_state)
+### find_parent(game_state)
 * `game_state` - The game state for which to find respective parent states
 
 Returns an array of parents for the game state. If none are found, the result array will be empty.
 
-### findChildren(game_state)
+### find_children(game_state)
 * `game_state` - The game state for which to find respective child states
 
 Returns an array of children for the game state. If bound by game rules, the result array will be empty.
 
-### getLevel(level)
+### get_level(level)
 * `level` - index of a level in the tree
 
 Returns the game states associated with the specified level.
@@ -39,7 +39,7 @@ Returns the game states associated with the specified level.
 ## Additional methods
 `tree_utils.py` contains functions for tree methods and additional methods.
 
-### generateGameState(stones, player, player1_points, player2_points)
+### generate_game_state(stones, player, player1_points, player2_points)
 * `stones` - The stone amount
 * `player` - Optional. The player who will be making the turn. By default, it is player 1.
 * `player1_points` - Optional. Point count for the first player. By default - 0.
@@ -47,29 +47,29 @@ Returns the game states associated with the specified level.
 
 Returns the game state in the corresponding `TFFFRRSSS` game state format.
 
-### getPlayerPoints(gameState, player)
+### get_player_points(gameState, player)
 * `gameState` - Current game state
 * `player` - Player whose points to get
 
 Returns the point count of the selected player.
 
-### getStones(gameState)
+### get_stones(gameState)
 * `game_state` - Current game state
 
 Returns the remaining stone count.
 
-### getPlayer(gameState)
+### get_player(gameState)
 * `game_state` - Current game state
 
 Returns which player is currently taking their turn.
 
-### takeStones(gameState, stoneCount)
+### take_stones(gameState, stoneCount)
 * `gameState` - Current game state
 * `stoneCount` - Amount of stones to take
 
 Returns the next game state according to the amount of stones taken.
 
-### undo_takeStones(gameState, stoneCount)
+### undo_take_stones(gameState, stoneCount)
 * `gameState` - Current game state
 * `stoneCount` - Amount of stones to return
 
