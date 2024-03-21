@@ -47,30 +47,30 @@ Returns the game states associated with the specified level.
 
 Returns the game state in the corresponding `TFFFRRSSS` game state format.
 
-### get_player_points(gameState, player)
-* `gameState` - Current game state
+### get_player_points(game_state, player)
+* `game_state` - Current game state
 * `player` - Player whose points to get
 
 Returns the point count of the selected player.
 
-### get_stones(gameState)
+### get_stones(game_state)
 * `game_state` - Current game state
 
 Returns the remaining stone count.
 
-### get_player(gameState)
+### get_player(game_state)
 * `game_state` - Current game state
 
 Returns which player is currently taking their turn.
 
-### take_stones(gameState, stoneCount)
-* `gameState` - Current game state
-* `stoneCount` - Amount of stones to take
+### take_stones(game_state, stone_count)
+* `game_state` - Current game state
+* `stone_count` - Amount of stones to take
 
 Returns the next game state according to the amount of stones taken.
 
-### undo_take_stones(gameState, stoneCount)
-* `gameState` - Current game state
-* `stoneCount` - Amount of stones to return
+### undo_take_stones(game_state, stoneCount)
+* `game_state` - Current game state
+* `stone_count` - Amount of stones to return
 
 Returns the previous game state according to the number of stones to return.
