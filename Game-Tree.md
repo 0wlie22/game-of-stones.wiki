@@ -5,6 +5,7 @@ Game states are described as a 9-digit number in a format `TFFFRRSSS`, where:
 * `RR` - Describes the remaining amount of stones on the table.
 * `SSS` - Describes the point count of the second player (009 if the player has 9 points).
 
+This means the game is limited to a maximum score of 999 (the maximum score achieved under regular conditions is 82) and a maximum stone count that can be played to 99.
 ***
 
 ## Class GameTree
