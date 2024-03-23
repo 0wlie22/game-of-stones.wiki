@@ -8,7 +8,7 @@ Game states are described as a 9-digit number in a format `TFFFRRSSS`, where:
 This means the game is limited to a maximum score of 999 (the maximum score achieved under regular conditions is 82) and a maximum stone count that can be played to 99.
 ***
 
-## Class GameTree
+# Class GameTree
 This class provides tree data and associated methods.
 
 Tree data is stored in an irregular 2d array where each level contains the associated game states.
@@ -75,3 +75,29 @@ Returns the next game state according to the amount of stones taken.
 * `stone_count` - Amount of stones to return
 
 Returns the previous game state according to the number of stones to return.
+
+# Experimental class GameState
+This class aims to provide a simplified way to traverse the game tree.
+
+## Methods
+### __init__(self, state)
+* `state` - Current game state
+
+A simple constructor.
+
+### take(count)
+* `count` - The amount of stones to take.
+
+Changes the state within the `GameState` class to the next state according to the stones taken.
+
+### undo_move()
+
+Reverses the previous take action. This can be repeated back to the initial state.
+
+### next_turns(turns):
+
+* `turns` - Optional. Generates and returns the game state tree up to a specified height. If not specified, generates a complete tree by default.
+
+### print_state(self):
+
+Prints out the current state. (Debug purposes)
